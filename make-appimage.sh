@@ -7,7 +7,7 @@ export ARCH
 export OUTPATH=./dist
 export ADD_HOOKS="self-updater.hook"
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
-export ICON=/usr/share/icons/hicolor/scalable/apps/net.kuribo64.melonDS.svg
+export ICON=https://raw.githubusercontent.com/melonDS-emu/melonDS/ff972523f8a70e877dd054439876c3c8c6b79197/res/melon.svg
 export DESKTOP=/usr/share/applications/net.kuribo64.melonDS.desktop
 
 # Deploy dependencies
